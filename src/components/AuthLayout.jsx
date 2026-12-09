@@ -25,6 +25,9 @@ export default function AuthLayout({ icon: Icon, title, subtitle, footer, childr
         {footer && (
           <p className="text-center text-sm text-muted-foreground mt-6">{footer}</p>
         )}
+        <p className="text-center text-[11px] text-muted-foreground/60 mt-4">
+          Outil développé par le service marketing Pôle Agricole
+        </p>
       </div>
     </div>
   );

@@ -54,6 +54,7 @@ export default function StudioLayout() {
           <p className="mt-2.5 text-xs leading-relaxed text-white/60">
             Un PDF importé devient un catalogue feuilletable, diffusé par un lien public stable.
           </p>
+          <p className="mt-4 text-[11px] text-white/40">Outil développé par le service marketing Pôle Agricole</p>
         </div>
       </aside>
       <main className="min-w-0 flex-1">
